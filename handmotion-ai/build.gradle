@@ -1,0 +1,5 @@
+// Top-level build file. Plugin resolution needs Google's Maven repository,
+// which is not reachable from every network. The app still builds from
+// Android Studio on a normal connection, and tools/build_apk.py reproduces
+// the same release APK without Gradle.
+tasks.register("wrapper")
