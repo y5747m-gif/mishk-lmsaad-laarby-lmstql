@@ -1,0 +1,7 @@
+dist/
+*.apk.idsig
+local.properties
+.gradle/
+.idea/
+build/
+keystore/release.pem

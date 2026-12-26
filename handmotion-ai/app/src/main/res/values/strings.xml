@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HandMotion</string>
+    <string name="accessibility_description">HandMotion uses this service only to perform the actions you assigned to your own gestures: home, back, recents, notifications, quick settings, and scrolling. It does not read the contents of other apps.</string>
+</resources>
